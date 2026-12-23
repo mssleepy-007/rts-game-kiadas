@@ -1,5 +1,5 @@
 {
- "version": "0.6.1",
+ "version": "0.7.0",
  "files": [
   {
    "path": "RTS-jatek",
@@ -9,9 +9,9 @@
   },
   {
    "path": "RTS-jatek.pck",
-   "sha256": "ebe5ebee1a1c70efef40e6baecc8f0c8f340d6e7014dd44b55b46fcda5e1c0c2",
-   "size": 85740,
-   "packed": 53841
+   "sha256": "d40d71e6478699ca0dcbfa185b6fbef60853b88543c499f917d1adc87589a86c",
+   "size": 95372,
+   "packed": 56810
   },
   {
    "path": "content/looks.json",
@@ -21,7 +21,7 @@
   },
   {
    "path": "content/version.txt",
-   "sha256": "87b241b275c591694846560e9879f50c9da3150f854efdabd782c539772f3033",
+   "sha256": "967d9afb101346667166f2e76e81910bc190488d7d41d50ca0072e9d92f00e32",
    "size": 6,
    "packed": 26
   },
@@ -63,9 +63,9 @@
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/Rts.Sim.dll",
-   "sha256": "a630fef9b29e02989a4fe3cbea36f1ba9bdf82eff0cb40d66eb06387c1718d02",
-   "size": 65536,
-   "packed": 29674
+   "sha256": "59b2428657b281529012eb2fb3b6a7353159b4a70ea0ef6acf3cb5b2bb2b50e6",
+   "size": 84480,
+   "packed": 38246
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.deps.json",
@@ -75,9 +75,9 @@
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.dll",
-   "sha256": "b459e3c8eb8488ca0df63087d856a51860601aa36b608edec7ea93be0a1bbd1a",
-   "size": 327680,
-   "packed": 139303
+   "sha256": "ba88c32afc1e436b18f564a6b7325345fbd198046f5574efe9d7e0a6f80e22b2",
+   "size": 353792,
+   "packed": 149729
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.runtimeconfig.json",
