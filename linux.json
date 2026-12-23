@@ -1,0 +1,1181 @@
+{
+ "version": "0.6.0",
+ "files": [
+  {
+   "path": "RTS-jatek",
+   "sha256": "d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc",
+   "size": 73672920,
+   "packed": 28367152
+  },
+  {
+   "path": "RTS-jatek.pck",
+   "sha256": "ebe5ebee1a1c70efef40e6baecc8f0c8f340d6e7014dd44b55b46fcda5e1c0c2",
+   "size": 85740,
+   "packed": 53841
+  },
+  {
+   "path": "content/looks.json",
+   "sha256": "52eb0ea9f3a0f9c04e67656640ea9ad193f413aeb720bbfa13c9bf6c019f2dea",
+   "size": 425,
+   "packed": 253
+  },
+  {
+   "path": "content/version.txt",
+   "sha256": "97a5d6e540a6120d09c39ddb667e0e8e2bac7fcc2ffef813b82e08fd60365bce",
+   "size": 6,
+   "packed": 26
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/GodotSharp.dll",
+   "sha256": "2afe2686aacfefac36da6601b59aeb05e560f06e4970cd5036100acd2ca4249d",
+   "size": 5928960,
+   "packed": 1523798
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/Microsoft.CSharp.dll",
+   "sha256": "03ed98107647cb7d0be62baefc0fa69964fe7a8771df7deb9850bacc0d8251c2",
+   "size": 796456,
+   "packed": 398948
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/Microsoft.VisualBasic.Core.dll",
+   "sha256": "8862c68ccc32528c589c312fdf0627c3a6b752bcf24f515e04ecc4026f85c61e",
+   "size": 1166120,
+   "packed": 559340
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/Microsoft.VisualBasic.dll",
+   "sha256": "874b3a60f2b2d43c06e85c165ae953fd1c7f22db5258b83e9ee5e9e4e9be74ec",
+   "size": 17192,
+   "packed": 9986
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/Microsoft.Win32.Primitives.dll",
+   "sha256": "8269bd5b6a623357993ebf8325ea2e27a4ab2c164efe7004c733653d7273a424",
+   "size": 15656,
+   "packed": 9272
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/Microsoft.Win32.Registry.dll",
+   "sha256": "e03a53fa342e6bf22d3d172505127afbe7ff7c69c4cd5fb612f9cc8eb3fd0707",
+   "size": 34640,
+   "packed": 16957
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/Rts.Sim.dll",
+   "sha256": "a630fef9b29e02989a4fe3cbea36f1ba9bdf82eff0cb40d66eb06387c1718d02",
+   "size": 65536,
+   "packed": 29674
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.deps.json",
+   "sha256": "aa743614c6f4eafc2a9605e95c02ce6a124e5f254c106c7db07c50dc7c01719e",
+   "size": 28740,
+   "packed": 2134
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.dll",
+   "sha256": "b459e3c8eb8488ca0df63087d856a51860601aa36b608edec7ea93be0a1bbd1a",
+   "size": 327680,
+   "packed": 139303
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.runtimeconfig.json",
+   "sha256": "4e942b3158ef95261409c51e80cdc95eb55c4e2b00fe5b5779fcdde844c06a1d",
+   "size": 360,
+   "packed": 240
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.AppContext.dll",
+   "sha256": "c4964210c428eff095979bce80bb023dfe5ffbebf922d7aa1d283c7ad3b7dc08",
+   "size": 15184,
+   "packed": 9171
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Buffers.dll",
+   "sha256": "4afa83539f52ae917e64b1afc74b8d88d8acd9a69da7de444993e530745e3082",
+   "size": 15184,
+   "packed": 9190
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Collections.Concurrent.dll",
+   "sha256": "3d5341ef9f43c96138e973ef5c7f728b4a5ea527c1dc5856c5fc424e0f8f0f73",
+   "size": 228176,
+   "packed": 114654
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Collections.Immutable.dll",
+   "sha256": "849da04332be9daee4f24642f2c50b74928549c33fab478ad4bd0af880226689",
+   "size": 984400,
+   "packed": 424952
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Collections.NonGeneric.dll",
+   "sha256": "647c005bb32be13b12744b7e31b7ab4828ebb37d80e09f985723066d1e6426f5",
+   "size": 93008,
+   "packed": 43959
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Collections.Specialized.dll",
+   "sha256": "91412e5ebb23890f15ed38a285dd1d31e299e688fbc3c80687bfb4cc5253ef2e",
+   "size": 93008,
+   "packed": 47144
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Collections.dll",
+   "sha256": "47936fe51b516c454e5c7023f17d43d58a9690d5f5e233455e2650b3bd5f9ae0",
+   "size": 289064,
+   "packed": 136910
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ComponentModel.Annotations.dll",
+   "sha256": "5af04344673393329d2d4b46635b04a2256c0744c4140b8cac6e22db81e3e590",
+   "size": 191272,
+   "packed": 87432
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ComponentModel.DataAnnotations.dll",
+   "sha256": "a08d08326582df6184a3c8f3225260076ecdbb92907ce551090b0bf9cdf792f4",
+   "size": 16720,
+   "packed": 9698
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ComponentModel.EventBasedAsync.dll",
+   "sha256": "6fcb6dd989678547db7ab89a906056a0d616e490a729b3e5e1450cdcd61ee143",
+   "size": 36176,
+   "packed": 19304
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ComponentModel.Primitives.dll",
+   "sha256": "b6782e33050eb6a0721cb8dd512a9d0b3cc414e6460e12a49dae4e9897e47fb6",
+   "size": 70952,
+   "packed": 34608
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ComponentModel.TypeConverter.dll",
+   "sha256": "f62eaa5bcf582debe8787d78e24c01a997e836113e8ec20ca275b7f3d7b66e4e",
+   "size": 760104,
+   "packed": 346663
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ComponentModel.dll",
+   "sha256": "d5712725440e492816567f257d45e739b95d79e0b016d6369f93f5c2d7b3da89",
+   "size": 17192,
+   "packed": 10117
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Configuration.dll",
+   "sha256": "481f39b7aa4b7d70bb6e4efad12c50f4165d38a3dfa1803c90b7f09d47f1520d",
+   "size": 19240,
+   "packed": 10237
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Console.dll",
+   "sha256": "6e1d29bea4b2b09b0e744e327821fcb772e70147d62608e9a63114246eb5a626",
+   "size": 198952,
+   "packed": 102129
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Core.dll",
+   "sha256": "4fc1f3445e6f191ef8a1ebb4b2dd7bf40ee9f4f0f6eafb0bdcb6f94650462bf7",
+   "size": 23336,
+   "packed": 11754
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Data.Common.dll",
+   "sha256": "e501fccc18fb6746153fd8de51b4f59fb2c55731982550be25a70d853fd9f0a1",
+   "size": 2802984,
+   "packed": 1299691
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Data.DataSetExtensions.dll",
+   "sha256": "8fd92afd5b8c2b19625ce270334d974409fa1d488cc64871cdd62846a5de6db1",
+   "size": 15656,
+   "packed": 9154
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Data.dll",
+   "sha256": "b10709bbe8d1f7109b0c281a82f4b7205f068ce2682f3f1d64f930e37df47953",
+   "size": 25384,
+   "packed": 12236
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.Contracts.dll",
+   "sha256": "064f5273fb7d0f17e471e2dd35ec27905e844274ffbd974555ed2c5128c64fb1",
+   "size": 16168,
+   "packed": 9464
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.Debug.dll",
+   "sha256": "9919a4e45b725bf78f4896fe55700f1c4b2b3128426345352175ddc8ffb6c68f",
+   "size": 15656,
+   "packed": 9347
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.DiagnosticSource.dll",
+   "sha256": "0d08c06f8f1f9ec59c3b56475cb78127ad9b4c2f4e764d26fbce2d97cf698c8e",
+   "size": 498000,
+   "packed": 236615
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.FileVersionInfo.dll",
+   "sha256": "358965778ea41b175577d80830f62dfa7db036977fefbab7d970af23f34c8eef",
+   "size": 43344,
+   "packed": 23365
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.Process.dll",
+   "sha256": "3be92800619544dc0a16f126901608576d3f7f621b32c3df1a1db19f50ab0b7b",
+   "size": 275280,
+   "packed": 137872
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.StackTrace.dll",
+   "sha256": "ce513ea53230441548883a58d95d958647d669fb16c5c82f2e1e769fc6e3e2ea",
+   "size": 35112,
+   "packed": 19618
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.TextWriterTraceListener.dll",
+   "sha256": "0e4b8a5a151eda5998a25cb35ec343dbabe530f9fd2d5c02fa192f1ec31f618e",
+   "size": 59216,
+   "packed": 30468
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.Tools.dll",
+   "sha256": "b7dd8e4d863db3a3d437aac872cbe6eed085e0af2ad10bd74ddbf4565d14248a",
+   "size": 15144,
+   "packed": 9251
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.TraceSource.dll",
+   "sha256": "43544e5acbf49016205df801c3eecaaa3a7b4d2b4f08b73a471215a65210ddf2",
+   "size": 131368,
+   "packed": 64073
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Diagnostics.Tracing.dll",
+   "sha256": "1f4fa63ea11f911fc03beaa07201030308e1163ce889dd847858efac043432f6",
+   "size": 16208,
+   "packed": 9592
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Drawing.Primitives.dll",
+   "sha256": "5c038b99b65264114eae7ba431fd301e061fd543b2b6812a681d39e256a77d58",
+   "size": 123688,
+   "packed": 57699
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Drawing.dll",
+   "sha256": "7406ea46930a232299ab473b7c78d568981807c97c8edebcffa8a9806bb49b76",
+   "size": 20304,
+   "packed": 11031
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Dynamic.Runtime.dll",
+   "sha256": "7ab80480cad6b36961f769de653cc75881ee93a8e872cacc8716969053686227",
+   "size": 16208,
+   "packed": 9540
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Formats.Asn1.dll",
+   "sha256": "d7620af33e08947f871eed56e1456febb65f180d0a210c8d0d850ac6dfa29b14",
+   "size": 224552,
+   "packed": 112546
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Formats.Tar.dll",
+   "sha256": "bb56f27f294de0815410ac5be6752b5ae3cee3d8c9b2740fc01309f34b2e29c0",
+   "size": 293672,
+   "packed": 144269
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Globalization.Calendars.dll",
+   "sha256": "62d945fcef79242f45d64b69228ce724a18f47533cd61b62af912067bb9e31d0",
+   "size": 15696,
+   "packed": 9391
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Globalization.Extensions.dll",
+   "sha256": "f4cc7d7eaa1667e38c5f09c16e9ebf3b9b36d77d7792e89c3e80363cdd8c68db",
+   "size": 15184,
+   "packed": 9264
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Globalization.dll",
+   "sha256": "daf2f06dec5cc8b08339083e8cb40b11f6b161eddc4b1b250babbd9cc73c3722",
+   "size": 15696,
+   "packed": 9352
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Compression.Brotli.dll",
+   "sha256": "2c2587c045e89af7b6a6e76a745c826831ac2ddda2e413d3178b42b0a5a3e959",
+   "size": 73552,
+   "packed": 38432
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Compression.FileSystem.dll",
+   "sha256": "7b992883923f8f1bc0b99b420092773704ee5cfefc3ba3e406ae3acf74773031",
+   "size": 15144,
+   "packed": 9069
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Compression.ZipFile.dll",
+   "sha256": "89ab979513bf7caa19bd120cf9e93850c9f17bb660c88c4926e6e53b24cb410a",
+   "size": 98600,
+   "packed": 50076
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Compression.dll",
+   "sha256": "743fd50d59317192f7e6bb4468caf99d4b2ba86795ec4efd5dcbb615f0d8df62",
+   "size": 416552,
+   "packed": 200102
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.FileSystem.AccessControl.dll",
+   "sha256": "e167e35b942138276bb3e44e2bfd7c0fabf4984a6cd05aac9ed24c8c1b5ade53",
+   "size": 33616,
+   "packed": 16225
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.FileSystem.DriveInfo.dll",
+   "sha256": "e0ed326dc837959b733347550d473441c831d92dfaccdddaded2b4d4c7eae921",
+   "size": 86352,
+   "packed": 45775
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.FileSystem.Primitives.dll",
+   "sha256": "3383795f31e2f6eb224fd3675c53a60fbcaa5334f38bd4b11fc481006479b12a",
+   "size": 15144,
+   "packed": 9253
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.FileSystem.Watcher.dll",
+   "sha256": "605f73a155820e6dc545dc609837410f6b34604aaba8b1e4290c9b712f0a36d6",
+   "size": 101200,
+   "packed": 54282
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.FileSystem.dll",
+   "sha256": "d16a9ed790a13184e4a561d7f7d9180cad004bfcd7e6cec8ee2b60124f065209",
+   "size": 15656,
+   "packed": 9376
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.IsolatedStorage.dll",
+   "sha256": "ef3d0fe9c4801863e2aaa57fc78721a016cb16bbbfcfae4e6e4aa56a20bc03c9",
+   "size": 76624,
+   "packed": 38867
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.MemoryMappedFiles.dll",
+   "sha256": "5cd4c0b37040d2ea44bd3c4a5a26a41a2e4f9b8d7b679c476a9721341ebfa119",
+   "size": 84304,
+   "packed": 43851
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Pipelines.dll",
+   "sha256": "6880e6868b031cf4d935022d63a0474ef09a9df57768f374cca8cbd0ef17924d",
+   "size": 181072,
+   "packed": 93916
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Pipes.AccessControl.dll",
+   "sha256": "1b7896af74f98dd69263a4273307faaacd4e6b9d0f4ac9d20b80a89630fecbd2",
+   "size": 24912,
+   "packed": 13248
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.Pipes.dll",
+   "sha256": "86c93c0fcb6c9b0d791bccc3d67c3b2ebcd95e1fba3cc36755838bc1428abdfd",
+   "size": 127272,
+   "packed": 63699
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.UnmanagedMemoryStream.dll",
+   "sha256": "a291bc4142ba2a4bd5506538f55ac00d88018082909a7ee78aec780b04fb030d",
+   "size": 15696,
+   "packed": 9305
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.IO.dll",
+   "sha256": "498e9c526834154566bdbabff2f6041a7105b648de959528f9f986d71a5d3fe5",
+   "size": 15696,
+   "packed": 9360
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Linq.AsyncEnumerable.dll",
+   "sha256": "1a0dfa00920865ba82d0f6744ee9747b26b4fd4a9b0dcb457ded9473576507da",
+   "size": 1328976,
+   "packed": 487915
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Linq.Expressions.dll",
+   "sha256": "a3b4015ac642081beeda6c03c211094cf0863526f2aec13400117a0c3502f6e8",
+   "size": 3724072,
+   "packed": 1215558
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Linq.Parallel.dll",
+   "sha256": "fa0d4ef21e8547f1d0fbe6e975974185ddd575e15572d2aca0ef0d54b78ad0a4",
+   "size": 776016,
+   "packed": 321596
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Linq.Queryable.dll",
+   "sha256": "e932391f0e002b15dca633e901e5217e52c594dff4b69c4818fc85072a16ccaf",
+   "size": 179024,
+   "packed": 64312
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Linq.dll",
+   "sha256": "de3e6350f916945d3afb98f02c7e6b6176b1cfe752d123daafa5c52200bbb5e1",
+   "size": 696656,
+   "packed": 305972
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Memory.dll",
+   "sha256": "8506f30e95d8262fa52d4f489979faeec0b59484cd667edd2fcc32c3fe185f2c",
+   "size": 152400,
+   "packed": 76270
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Http.Json.dll",
+   "sha256": "18dc2fa1b7854ca8208c930a916f8275457089074f131916ee6f7d1f63f40489",
+   "size": 120144,
+   "packed": 57528
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Http.dll",
+   "sha256": "026348981bef11d00ad2edabca186c84687a316a1e397e50ed5845e749cbb9d5",
+   "size": 1726760,
+   "packed": 805802
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.HttpListener.dll",
+   "sha256": "bc8091004748002055891c5e5a2e67c672ef8172fa9736f6dbd2fb3b9069dddb",
+   "size": 293712,
+   "packed": 148126
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Mail.dll",
+   "sha256": "9521508404c409d6b0183b4d078bb407e4dc6a666c330f85a3d7e2ef43bb4e9f",
+   "size": 481616,
+   "packed": 220810
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.NameResolution.dll",
+   "sha256": "511885ebd20eb4d961b8045f3f52851975d4ec41f8e9c577ba950be3565c9bc5",
+   "size": 97616,
+   "packed": 51243
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.NetworkInformation.dll",
+   "sha256": "8fc1aaf849e5d49c93ba775d7b02f3fef3af6824f5fbcc97f82d972e2b060a68",
+   "size": 172328,
+   "packed": 83220
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Ping.dll",
+   "sha256": "7a232f4a3a4a1a6ebb958f754c15b690a9b3899c29af94139f46fc0197763c53",
+   "size": 105256,
+   "packed": 56345
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Primitives.dll",
+   "sha256": "f9094cd3c7736b4304bb369e815ef5409f5ab099e131ee4493f49e24b3d56ec2",
+   "size": 214864,
+   "packed": 110322
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Quic.dll",
+   "sha256": "783a19ce1479f736b9a5ae9bcdec76efbac993c073923325204486d3c827a86d",
+   "size": 354600,
+   "packed": 168062
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Requests.dll",
+   "sha256": "2df7a7c9408ca7c4feede6666e9d84d3e59e6dbf29ce589f1d153a75b98088d4",
+   "size": 367952,
+   "packed": 180455
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Security.dll",
+   "sha256": "f4c2527cf1455ecc3fab0eee741ffc6f909dc0cd221a345c05f24a411feb4470",
+   "size": 847656,
+   "packed": 383927
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.ServerSentEvents.dll",
+   "sha256": "2ac51d5973617e8b085930a8dd7a7458df759ffb82be22f18d39b4375457c0c4",
+   "size": 72016,
+   "packed": 39791
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.ServicePoint.dll",
+   "sha256": "1ddd4e5806d73f2d670bcf58295af0a0ad939f1ba236180c15bf95c0ebda7f21",
+   "size": 15144,
+   "packed": 9242
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.Sockets.dll",
+   "sha256": "3fa6d855ce12d19cd504a3070857e3cee51740db8994b89f57fcf4f0c8434bd1",
+   "size": 603432,
+   "packed": 289799
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.WebClient.dll",
+   "sha256": "54d6ec8899a570f9bf6e9941a2aaceeea81938cf076a1e6383c46ce55c193a0b",
+   "size": 156968,
+   "packed": 75902
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.WebHeaderCollection.dll",
+   "sha256": "48193b4d7f8e441ee75cd675c59c594908de522e26dc75671cb62d4b7a0c1aab",
+   "size": 55080,
+   "packed": 27848
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.WebProxy.dll",
+   "sha256": "3c54da0de36f7c6e160a7658c4bb2a196f0a202df5f834200e0f4738e72987d7",
+   "size": 33104,
+   "packed": 18844
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.WebSockets.Client.dll",
+   "sha256": "01370ab823a5cec7f0272f52db7153f07f7949d2363d55ec89dcc2aae42f3fe5",
+   "size": 90960,
+   "packed": 47057
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.WebSockets.dll",
+   "sha256": "9b7606e3388bfa750fa67076c48227b5836f8217152a774393742aafbd6b0235",
+   "size": 237352,
+   "packed": 117270
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Net.dll",
+   "sha256": "de5ef672f3f802e05e7ffdb18e8b281611899f5479d3e0856eb5bb6770b4f2fb",
+   "size": 17192,
+   "packed": 9851
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Numerics.Vectors.dll",
+   "sha256": "b18bbb0fe6653b52c05964dbbb9615b490cb95f8b5202ab683e4ff5fb9186838",
+   "size": 15696,
+   "packed": 9344
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Numerics.dll",
+   "sha256": "4d73b31ca16aa4a8958cc76662b833d795856bc3de8676c97110d920a8cec6a2",
+   "size": 15144,
+   "packed": 9104
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ObjectModel.dll",
+   "sha256": "f38fd961fc80b35c295c725e71fbc8cdce83de237cfe5615da11f71358af6218",
+   "size": 69456,
+   "packed": 35147
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Private.CoreLib.dll",
+   "sha256": "cf83ea343eff6c46193cfc4dce02480338cb34a620e00e8d47452424d3ae52d8",
+   "size": 15577896,
+   "packed": 6440678
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Private.DataContractSerialization.dll",
+   "sha256": "75f8e4121c5747f43f01f2cc39df9234187cbfb2074938774629e65a7ee6cf47",
+   "size": 2071376,
+   "packed": 902072
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Private.Uri.dll",
+   "sha256": "deae6712ede2d571c741c018e341405007a1e7072858633902b66b9555f7b9c8",
+   "size": 245584,
+   "packed": 133844
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Private.Xml.Linq.dll",
+   "sha256": "b6b2dd0742e0b7464e3f84c214f7ff7ea898f0cb80f924de57468dd62924bcaf",
+   "size": 388944,
+   "packed": 186132
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Private.Xml.dll",
+   "sha256": "6bed6410cb0bc6afa004dc01e6e9b22f6d1d389045c1be4ed10b1b4bb50918c1",
+   "size": 7904592,
+   "packed": 3496638
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.DispatchProxy.dll",
+   "sha256": "925480184a74c76b57818b46abf8fc7658d8ffc84e129d4fadc51734feb44725",
+   "size": 67368,
+   "packed": 35524
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.Emit.ILGeneration.dll",
+   "sha256": "53db956c1fe86d32d97e912fc5bc3c3a3e23686aa5014a5324f09cbc90a001a2",
+   "size": 15656,
+   "packed": 9333
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.Emit.Lightweight.dll",
+   "sha256": "ff713b5588974ea1e5f2ff413684da2ecfc2e0af91847c5f3624b0c0da14aef6",
+   "size": 15656,
+   "packed": 9309
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.Emit.dll",
+   "sha256": "aa04aae12403b6ae2e07ad00ac87dbc1d91bd444fdc311bcac84b8e9f8f19ed5",
+   "size": 302928,
+   "packed": 146426
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.Extensions.dll",
+   "sha256": "5daa069547ae598baeec51b4cb47bc2b1bf2d767fe6750b35bd3ea64ceaafa02",
+   "size": 15144,
+   "packed": 9216
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.Metadata.dll",
+   "sha256": "812389c58c3ec9673753e36943b3e7af6b5e1a3961e8ebc5f9391d721cb6d402",
+   "size": 1148200,
+   "packed": 501178
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.Primitives.dll",
+   "sha256": "f2e940a375f904beb5273c72cfd30ddb46749edf5524e229bd9e27f19f078722",
+   "size": 15656,
+   "packed": 9441
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.TypeExtensions.dll",
+   "sha256": "25f8c22994cfe46f04b5f7af3ca81c86dcee94beb3587744dd9609212dc79363",
+   "size": 32552,
+   "packed": 16339
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Reflection.dll",
+   "sha256": "512aff25a7ce470390c689f97ede5d197ad6d036d81e8224811faad95be0e998",
+   "size": 16208,
+   "packed": 9572
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Resources.Reader.dll",
+   "sha256": "878dcac8af45967dbdf78cc7a4a189bbcc6ec9cd202207e25da658b8d189da5e",
+   "size": 15144,
+   "packed": 9183
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Resources.ResourceManager.dll",
+   "sha256": "d5711b34628003d8708c8ab11c5a08f200a79e4f67231fe96f6d110eb268a374",
+   "size": 15656,
+   "packed": 9303
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Resources.Writer.dll",
+   "sha256": "8eb77f6c74271e4a43eab88fb294bbb4239194e80d53450a3fbe378e114de2a7",
+   "size": 42280,
+   "packed": 23180
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.CompilerServices.Unsafe.dll",
+   "sha256": "418520c891c439dd8ba9593a023e1dbc171d87587dfd54b7e5049edee5789901",
+   "size": 15144,
+   "packed": 9176
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.CompilerServices.VisualC.dll",
+   "sha256": "32b581934a43daed3fba09c297f8c1139729ce1453a7ab967d83523aa6c15ad3",
+   "size": 18728,
+   "packed": 10817
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Extensions.dll",
+   "sha256": "9129c7956e5ff87254736c0f2c6ad5054d78d628d6dbeccfa642c1c45d239d38",
+   "size": 17744,
+   "packed": 10124
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Handles.dll",
+   "sha256": "eb0b3b0a8140db9002815512d5978b1911a52e87b2558c0f4607446f4a51412d",
+   "size": 15656,
+   "packed": 9274
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.InteropServices.JavaScript.dll",
+   "sha256": "96967d0c52c2f621ea0091e8e5455b3251aa4ea1d6dc231b3411088d926b5ba7",
+   "size": 39760,
+   "packed": 18165
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.InteropServices.RuntimeInformation.dll",
+   "sha256": "9f641db489b759bf07b2b0f1aa4a9e47b131f7dcd152e32659f33c68cfaa0b35",
+   "size": 15696,
+   "packed": 9243
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.InteropServices.dll",
+   "sha256": "9f27168625d77aed68543d61718530e313f90638093436f0ffd6d85083f7a017",
+   "size": 102696,
+   "packed": 51084
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Intrinsics.dll",
+   "sha256": "9c56e54544343af9bed40112fd18e79ed7388096b6bfd6bd12850838814b4a51",
+   "size": 17192,
+   "packed": 9919
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Loader.dll",
+   "sha256": "8cd16a60497db62ac50b3a7c8956b94ce62fe9e761a7692ec6dd3eaec2541530",
+   "size": 15656,
+   "packed": 9393
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Numerics.dll",
+   "sha256": "1638653eb8bcfaeb5375d7d9e394bf94ecaeaa753aa016c08467589d015c364b",
+   "size": 343376,
+   "packed": 171385
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Serialization.Formatters.dll",
+   "sha256": "863573f42650057badbc6b13fa0cdf45e999c6e3d7e397d13eb3055dc4b8c219",
+   "size": 116008,
+   "packed": 59495
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Serialization.Json.dll",
+   "sha256": "84b19f20038c7def4095597e3b9d4cb41bc5b70daecd58c341253dc77c37e9f4",
+   "size": 15656,
+   "packed": 9312
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Serialization.Primitives.dll",
+   "sha256": "dd5428dc23fc669474dd796370edb7ed2c2f67f0d9994dab926e4b5aff56557e",
+   "size": 29008,
+   "packed": 15226
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Serialization.Xml.dll",
+   "sha256": "95a41f218ff1d210bfa7a7dac5ae7473b62a747d2dc1e24f93871b1b617f3f36",
+   "size": 16680,
+   "packed": 9650
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.Serialization.dll",
+   "sha256": "ecc818bdbfff806e805075f93d486e7b2a0f7e60d07aaf8a1f7caf621e1fd3d9",
+   "size": 16680,
+   "packed": 9609
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Runtime.dll",
+   "sha256": "0a8b9c66b190e0ea3ba58a47555b1f71f38d4c46645408f0f35beaa8169c787c",
+   "size": 44840,
+   "packed": 18202
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.AccessControl.dll",
+   "sha256": "f8dbc52c6d20c70a200a0332fc68f3400ac3b8b7c831121f023b2d2fc1e0778a",
+   "size": 59728,
+   "packed": 25251
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Claims.dll",
+   "sha256": "c0da9b03a43de0b83bb493d51eb6462fd1157c54c257862ae85545bd352e072a",
+   "size": 92968,
+   "packed": 44482
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.Algorithms.dll",
+   "sha256": "d385f8fd10815aeb373ded003820fc6574f5f69c4eca68ad9f1e731ee2849a43",
+   "size": 17232,
+   "packed": 9822
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.Cng.dll",
+   "sha256": "a49df21bd3eba47cca62b6546d6670c86060fe7303050a456c230d5b796ce455",
+   "size": 16168,
+   "packed": 9546
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.Csp.dll",
+   "sha256": "a6817200858a36af46df15b6f601c767b59ff26b498f9dd7279d1c02916daa92",
+   "size": 16168,
+   "packed": 9405
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.Encoding.dll",
+   "sha256": "d49ccc736d8efc06885022f9dbb39ce626ae48e3f633daa349d156b7b8033e95",
+   "size": 15656,
+   "packed": 9335
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.OpenSsl.dll",
+   "sha256": "c74c2ac30030825104523a6b8104827f36e9d8a8bef3c4bd72dcd253edac712a",
+   "size": 15656,
+   "packed": 9270
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.Primitives.dll",
+   "sha256": "118a3dc69519b3c9787f9dab6f695f82189657add3f4534c1db8dc4449de54d4",
+   "size": 15656,
+   "packed": 9406
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.X509Certificates.dll",
+   "sha256": "de4b96209bf8ea44bf609822f6efbbe8661ca9a79a96b2e0acb5f4ead341c83e",
+   "size": 16720,
+   "packed": 9783
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Cryptography.dll",
+   "sha256": "a338270ead0498250264c239620b774953dafbbe6e947167ffaaff49e8339621",
+   "size": 2652968,
+   "packed": 1105825
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Principal.Windows.dll",
+   "sha256": "cc54aff58a47b99bc9ef42caec139157f761dabe92e99abc0db48e99b7461b54",
+   "size": 39208,
+   "packed": 18989
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.Principal.dll",
+   "sha256": "b8d82afeb8635c4a0ace5f7b71e8193d0859bd7cd882805c051484ca59b6cfd8",
+   "size": 15184,
+   "packed": 9250
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.SecureString.dll",
+   "sha256": "4d1ee6d8ab64cbe14c40625b841e39d5f585266238279c568da404b2c4e69729",
+   "size": 15656,
+   "packed": 9259
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Security.dll",
+   "sha256": "bdf60837ebab86b3cc04eea0449e52efe4ea993797067c319e14f0e0a0f8e032",
+   "size": 18256,
+   "packed": 10091
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ServiceModel.Web.dll",
+   "sha256": "bc60ccba7f334d588d9ec84cb6c144857550250069486886317b383835abf644",
+   "size": 16720,
+   "packed": 9635
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ServiceProcess.dll",
+   "sha256": "25d04e7047df86505fafec43bca341c903e2c4c05d7a7af7260cd4f7cacb50b1",
+   "size": 15656,
+   "packed": 9375
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Text.Encoding.CodePages.dll",
+   "sha256": "e06dc9c7af6757033006f0b92e1cc845cf47b7aaffeb199890e62ab61676aaad",
+   "size": 852264,
+   "packed": 586582
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Text.Encoding.Extensions.dll",
+   "sha256": "6ef704eee8c7b956192cf7cd645cc5047aa9f7c35f9586a4c91014dd729fdc19",
+   "size": 15696,
+   "packed": 9334
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Text.Encoding.dll",
+   "sha256": "90fd5fabe86fd76be40e06201e73bebefe81f9bfe62da7ff1cf8d6238fc332a0",
+   "size": 15656,
+   "packed": 9300
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Text.Encodings.Web.dll",
+   "sha256": "324fbf2ce48cd4bf6da672a4efac0672effea21631419b7c518fb0b4b4866939",
+   "size": 114000,
+   "packed": 53220
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Text.Json.dll",
+   "sha256": "023505668d941d292d6cbdb1eacb6bea92948f2b29046dfcc6ee39a7239265bb",
+   "size": 1883432,
+   "packed": 803459
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Text.RegularExpressions.dll",
+   "sha256": "e53554d589c395669bcc5e1368a0934a5f1e454fc0049e814fce4f4faad4c8b8",
+   "size": 1036584,
+   "packed": 502394
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.AccessControl.dll",
+   "sha256": "24e1f05311183acaa77a9273b129c3b3944e6b06b98f9ea69d10184f6418cda2",
+   "size": 34640,
+   "packed": 16269
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Channels.dll",
+   "sha256": "44c33f455991f949fa8b37faf9f6d756285888c14efbbd5dce3e352e70a9d0d1",
+   "size": 149328,
+   "packed": 74533
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Overlapped.dll",
+   "sha256": "b7535d0cea010798210a34462ea7ef27780d02c8c2279e97c22446a26b0e54ca",
+   "size": 15656,
+   "packed": 9366
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Tasks.Dataflow.dll",
+   "sha256": "58adb9c56138d32efabd611677244212c86316dffaed0b35e91ee93935867be8",
+   "size": 471336,
+   "packed": 218177
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Tasks.Extensions.dll",
+   "sha256": "85e765ace71c02c9cb95fcfea11c632416aab0d45a0a65e328622b5a291209d9",
+   "size": 15656,
+   "packed": 9384
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Tasks.Parallel.dll",
+   "sha256": "aae8ebcc41a4030b0437bb42c140f47cba9163d9abd9e5de7c15fe1e830bd1bf",
+   "size": 121640,
+   "packed": 60115
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Tasks.dll",
+   "sha256": "ab34a5e4c5e4d6bc7cd27a859db5ba24e89fd724e81101bc2dd80495cab1a067",
+   "size": 16720,
+   "packed": 9678
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Thread.dll",
+   "sha256": "98007546c4c25ee6bff52b03105e35954b353b2ef90820626df68f853f8076ac",
+   "size": 15656,
+   "packed": 9400
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.ThreadPool.dll",
+   "sha256": "5321c996826fc984118edf9071c2c15e75aabcf1cb763be543863bcea3a86f1a",
+   "size": 15696,
+   "packed": 9341
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.Timer.dll",
+   "sha256": "3e475743f316bed42778f2270668e694364f2169b106d17cbba3ce9259a476f8",
+   "size": 15144,
+   "packed": 9189
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Threading.dll",
+   "sha256": "6e3b8e7502bda9356717af60eb3797462284689d2bdec38a265222d4becc0b45",
+   "size": 74024,
+   "packed": 39799
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Transactions.Local.dll",
+   "sha256": "c9023369f377a28176b3bf2eb69726cd70372a1e2bebd8efceae4cc280ffb808",
+   "size": 357200,
+   "packed": 141389
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Transactions.dll",
+   "sha256": "54afc1fb29b997cd51bec3b6c0912883018b0fa16ff1c54b754eef3dcadb2ac4",
+   "size": 16680,
+   "packed": 9490
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.ValueTuple.dll",
+   "sha256": "f967a7ec140a2294902622e4e188f23c33249f050b866b2da4e785861569b9ec",
+   "size": 15656,
+   "packed": 9249
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Web.HttpUtility.dll",
+   "sha256": "c517a9f39104523774960717916b855d1599c63a029577249ff55953626824b4",
+   "size": 52560,
+   "packed": 29734
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Web.dll",
+   "sha256": "6745d968b0587c6bf88edebcc1de1b029dd3165edf53d0d077dadc3f792edd4d",
+   "size": 15144,
+   "packed": 9171
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Windows.dll",
+   "sha256": "7cc3b1ddfe7d6a172f14aa9abc7471ec80b8e1072e2803819498f37fce8701c9",
+   "size": 15656,
+   "packed": 9336
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.Linq.dll",
+   "sha256": "3d3dc4cc66aa279678be0499fa97a4df601fbe1b2ceac73c59bcd789f20f6558",
+   "size": 15656,
+   "packed": 9296
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.ReaderWriter.dll",
+   "sha256": "7effa0d692b7b137195f3f36b83c3811264a3c6a33f9390e5566f867adbd97e2",
+   "size": 21800,
+   "packed": 11168
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.Serialization.dll",
+   "sha256": "d01bea860dc189ab5f3f8004f2c7ee1f16a5de17212a8eef81da597baa0a9669",
+   "size": 16168,
+   "packed": 9333
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.XDocument.dll",
+   "sha256": "49f47644cf22048fd745ab6892bc8c13153303c997d129ffdb232323999f40dc",
+   "size": 15696,
+   "packed": 9486
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.XPath.XDocument.dll",
+   "sha256": "5159183a0e730a96c62f9dabf3b7d97e4f5b3ef5853dc20d86296fdbfcb6c432",
+   "size": 17232,
+   "packed": 9993
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.XPath.dll",
+   "sha256": "c2e4f37a830096b06e72ac6cef3c2732f105a8896166d482348736c387d5af17",
+   "size": 15656,
+   "packed": 9388
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.XmlDocument.dll",
+   "sha256": "87ac0eb31f2809f93f7e6b181b909cc2588809a9c633157d03a9d9bb8f56b849",
+   "size": 15656,
+   "packed": 9430
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.XmlSerializer.dll",
+   "sha256": "d7e693d709022d951e92aa426777b5d3b636fe419718fd921a25c4d2b3df3d34",
+   "size": 17744,
+   "packed": 9970
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.Xml.dll",
+   "sha256": "869968a82c1754a0c2fdd8bb581032e6d42c4eb339f322affa383dc78509502f",
+   "size": 23336,
+   "packed": 11424
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/System.dll",
+   "sha256": "bfb7576f268f51d4ba66b3f04323af2a22edb4dec2ef58af4fdfc766b66b6456",
+   "size": 50512,
+   "packed": 19305
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/WindowsBase.dll",
+   "sha256": "80d1c39265878accdc971b0e80a8dde02bcec8c347658ff7ebaacaeca0249c44",
+   "size": 16168,
+   "packed": 9600
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/createdump",
+   "sha256": "146e5ac281f8c360028f66ace5855a36548cef129f0600bd5df7332d4b0f7357",
+   "size": 110712,
+   "packed": 52405
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libSystem.Globalization.Native.so",
+   "sha256": "0f96c8a4764d295c3f63dda18b8e5011c142f672ee7793a5b9f338eb5feb764e",
+   "size": 61104,
+   "packed": 24966
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libSystem.IO.Compression.Native.so",
+   "sha256": "df031c7effbe87524152e9f1f213ed4603f5eff9474fecca6ded9681e6582a0b",
+   "size": 1025824,
+   "packed": 475095
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libSystem.Native.so",
+   "sha256": "4bbacc7f806376dacb21969ed2af3ca33a17241f49b2e1c7be66c0cf92768582",
+   "size": 95640,
+   "packed": 37833
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libSystem.Net.Security.Native.so",
+   "sha256": "6a3ad4d41811333f020e5311aa56abe693cb3dd8b9b16d34b78c97693bd67d4d",
+   "size": 14664,
+   "packed": 5667
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libSystem.Security.Cryptography.Native.OpenSsl.so",
+   "sha256": "b4eb45034b5fb67fc561df8ee142158fc01758ab1916d3ae25a04a02c7cef717",
+   "size": 190368,
+   "packed": 65982
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libclrgc.so",
+   "sha256": "b3ed99e6124ceedce3ba2d11b34b7002594456e9d0f924ca9ea39f619e89e0c8",
+   "size": 941688,
+   "packed": 437048
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libclrgcexp.so",
+   "sha256": "252b4740081da8fb65eb5f86074e89eeff06201c5b2ff6e7e1dcce4b79b9e808",
+   "size": 1025072,
+   "packed": 478231
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libclrjit.so",
+   "sha256": "a4c59375c2736304a393746ee05cee5be56e4a06877194afda3f32b487322f70",
+   "size": 4768112,
+   "packed": 2100174
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libcoreclr.so",
+   "sha256": "c748a894a435e6665ede96cec5e25a4d1ab0be845adf74578ce93cf50c3934a3",
+   "size": 7115512,
+   "packed": 2828303
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libcoreclrtraceptprovider.so",
+   "sha256": "715ff26a15124ed962b9333508311e9457a7306835f58ad9899bd880eb827dc4",
+   "size": 890904,
+   "packed": 78929
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libhostfxr.so",
+   "sha256": "7657ed46d3566133d6f605ab53319750c7ef1fa33e40a14668981bf7fb5a31ae",
+   "size": 327032,
+   "packed": 146823
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libhostpolicy.so",
+   "sha256": "ea202d4c99f5127574abc728ef96c53260cea5a969ebe3dd93e63c7847cfe41e",
+   "size": 313576,
+   "packed": 142002
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libmscordaccore.so",
+   "sha256": "190d79eeb540b5be2adafe1af1c0653da9b551b23016265a1f95c3acc2591633",
+   "size": 2406896,
+   "packed": 941366
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/libmscordbi.so",
+   "sha256": "88d6e60806ae1b8584f819252cf7806e0070c49f4071739b60cb183de7c81c5a",
+   "size": 1634744,
+   "packed": 614768
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/mscorlib.dll",
+   "sha256": "946fb92db292f01ac04760251095c023634b375ba90f3c55a3a577c758a424e1",
+   "size": 59728,
+   "packed": 22298
+  },
+  {
+   "path": "data_RtsGame_linuxbsd_x86_64/netstandard.dll",
+   "sha256": "64954b393c37ce63545feddf2c027305be03b885e7729f63629c7d2b2a1929c9",
+   "size": 100688,
+   "packed": 33067
+  }
+ ]
+}
