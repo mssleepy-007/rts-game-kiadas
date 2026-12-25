@@ -1,5 +1,5 @@
 {
- "version": "0.25.0",
+ "version": "0.26.0",
  "files": [
   {
    "path": "RTS-jatek",
@@ -9,9 +9,9 @@
   },
   {
    "path": "RTS-jatek.pck",
-   "sha256": "847121811ebaa9e4032cff3205bb73cb76b731fb766f7a40291e8ed475fc32a9",
-   "size": 2510924,
-   "packed": 2450686
+   "sha256": "7d18569ed7393e22971e837853ab97b9572007d49332394410b49938fd53ff6e",
+   "size": 2513088,
+   "packed": 2451348
   },
   {
    "path": "content/looks.json",
@@ -21,15 +21,15 @@
   },
   {
    "path": "content/releases.json",
-   "sha256": "496db2d3695bc76746be6502cfcac7f07b5f7c583fa4abf6e7e72ade783fad74",
-   "size": 11307,
-   "packed": 4160
+   "sha256": "953d11d9cb1f118667fcbc9643810d6917b836914ec39cedea88c0f22c7ca511",
+   "size": 13187,
+   "packed": 4909
   },
   {
    "path": "content/rules.json",
-   "sha256": "8dd3abcf96c7b36d616bcbaa86903ac782aca53ac9ba7a2f4720b9f0d666627a",
-   "size": 13173,
-   "packed": 3821
+   "sha256": "b8bd52f43b9201e6aa6e4ccd76c37d4f21b00115eb2e879f7b0a0c5da007cfb2",
+   "size": 37529,
+   "packed": 9710
   },
   {
    "path": "content/tree.json",
@@ -39,7 +39,7 @@
   },
   {
    "path": "content/version.txt",
-   "sha256": "e3d551f1b0af9e17eee5c0813d9078f16c853a330487f1cf0cd589bcfea2aae5",
+   "sha256": "4f3ca66d226add972dc2f23d7873308d893c7629bb9bc8d961c77ffae5e80bcb",
    "size": 6,
    "packed": 26
   },
@@ -87,9 +87,9 @@
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/Rts.Sim.dll",
-   "sha256": "957b5a4373554e2ff85e413dd77a284d896a6ae78589de465978adbc95dacabf",
-   "size": 387072,
-   "packed": 158817
+   "sha256": "9c450636fcdcaeb184f6a1e9b5753f94c37719d8e1c4de75aacbe0ed98120623",
+   "size": 482304,
+   "packed": 192249
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.deps.json",
@@ -99,9 +99,9 @@
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.dll",
-   "sha256": "b445d134bb1d6eadf5e8561239e6bef7f970e857db3b2436ee077b7f9a57ccf6",
-   "size": 1090560,
-   "packed": 424820
+   "sha256": "d44f4a62099c7074e5e5b29936d93afcfe524ee8bf812a3961a7524a72117004",
+   "size": 1254912,
+   "packed": 474104
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.runtimeconfig.json",
