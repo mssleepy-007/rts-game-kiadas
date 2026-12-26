@@ -1,5 +1,5 @@
 {
- "version": "0.29.0",
+ "version": "0.29.1",
  "files": [
   {
    "path": "RTS-jatek",
@@ -9,9 +9,9 @@
   },
   {
    "path": "RTS-jatek.pck",
-   "sha256": "f563348188ccbbbc68c17830487e7e34b608004f0a34204f024fd9c21af0343c",
-   "size": 2526652,
-   "packed": 2455332
+   "sha256": "127830d5e2003942a5e493dc0ab9fd81f3bcfcf9f04229778a0af2b44e2c7a41",
+   "size": 2527124,
+   "packed": 2455435
   },
   {
    "path": "content/looks.json",
@@ -21,9 +21,9 @@
   },
   {
    "path": "content/releases.json",
-   "sha256": "1eed39f19fff4e47f24ed598b175f9c5196c992e95c62ec7770257f89a9666e9",
-   "size": 18002,
-   "packed": 6726
+   "sha256": "fbecf99b4414706b07ce43e648e9d7b1c8661bffa2f7472b63c6c1809211f219",
+   "size": 19250,
+   "packed": 7158
   },
   {
    "path": "content/rules.json",
@@ -39,15 +39,15 @@
   },
   {
    "path": "content/version.txt",
-   "sha256": "a68641c6aacd345c4931a6217331d2bf43398c7bc134666a2f756953eab407aa",
+   "sha256": "876f57e3f898964859b7c7b09f7826e8e93852fff279af93930ff017bbcc4eb0",
    "size": 7,
    "packed": 27
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/GodotSharp.dll",
-   "sha256": "2afe2686aacfefac36da6601b59aeb05e560f06e4970cd5036100acd2ca4249d",
-   "size": 5928960,
-   "packed": 1523798
+   "sha256": "fa15f0670d69c6a325818524c07d357325ea6ac253b338be8af999b367b7d8e4",
+   "size": 6033920,
+   "packed": 1563005
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/Microsoft.CSharp.dll",
@@ -87,9 +87,9 @@
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/Rts.Sim.dll",
-   "sha256": "d7e7768f38332e93f18981f47e6f5e756f78396b8428542bf95ba56d07a40f49",
+   "sha256": "cc89308b6d2daa927e9a9785854787e2699966ca061e1b71a5c2fe28012f83ba",
    "size": 568320,
-   "packed": 227422
+   "packed": 227484
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.deps.json",
@@ -99,9 +99,9 @@
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.dll",
-   "sha256": "0053a9ac3ad6d407e95e91c37e6165b19df329a2016f49c7779e62e76d7a1b68",
-   "size": 1529344,
-   "packed": 576345
+   "sha256": "8f14dbc90dd7f21b33c8c1ca0c5ae274faa301b16ef478e0da867d18ac69e07e",
+   "size": 1581568,
+   "packed": 596545
   },
   {
    "path": "data_RtsGame_linuxbsd_x86_64/RtsGame.runtimeconfig.json",
